@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply font-sans antialiased bg-white text-slate-900;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-block bg-red-600 text-white font-bold py-3 px-6 rounded shadow-lg transform transition active:scale-95;
+  }
+}
