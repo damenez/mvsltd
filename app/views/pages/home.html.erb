@@ -1,39 +1,87 @@
-# <div class="relative w-full min-h-screen bg-slate-900 overflow-x-hidden">
-  <div class="relative min-h-screen overflow-hidden bg-black">
+<div class="relative w-full min-h-screen bg-slate-900 overflow-x-hidden text-white font-sans">
   
-  # <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Mayon_Volcano_Profiles.jpg/1280px-Mayon_Volcano_Profiles.jpg" 
-  # <%= image_tag "mayon.jpg", class: "absolute inset-0 w-full h-full object-cover brightness-50" %>
   <%= image_tag "mayon.jpg", 
-              alt: "Mayon Volcano", 
-              class: "absolute inset-0 z-0 w-full h-full object-cover brightness-[0.4]" %>
-       
+                alt: "Mayon Volcano backdrop", 
+                class: "absolute inset-0 z-0 w-full h-screen object-cover brightness-[0.3] fixed" %>
 
-  <div class="relative z-10 w-full min-h-screen flex flex-col">
+  <div class="relative z-10 w-full">
     
-    <nav class="w-full flex justify-between items-center px-6 md:px-12 py-8">
-      <div class="text-white font-black text-2xl tracking-tighter uppercase">
+    <nav class="w-full flex justify-between items-center px-6 md:px-16 py-10">
+      <div class="font-black text-3xl tracking-tighter uppercase">
         Mayon<span class="text-red-600">Volcano</span>
       </div>
-      <div class="hidden md:flex space-x-8 text-xs font-bold text-gray-300 uppercase tracking-[0.2em]">
+      <div class="hidden md:flex items-center space-x-10 text-xs font-bold uppercase tracking-[0.3em] text-gray-400">
         <a href="#services" class="hover:text-white transition">Services</a>
-        <a href="mailto:dennis@mayonvolcano.software" class="text-white border-b-2 border-red-600 pb-1">Contact</a>
+        <a href="#contact" class="hover:text-white transition">Location</a>
+        <a href="mailto:mayonvolcanosoftware@gmail.com" class="bg-red-600 text-white px-6 py-3 rounded-sm hover:bg-red-700 transition">Get a Quote</a>
       </div>
     </nav>
 
-    <div class="flex-grow flex items-center justify-center px-6">
+    <section class="h-[80vh] flex items-center justify-center px-6">
       <div class="text-center max-w-5xl">
-        <h1 class="text-6xl md:text-9xl font-black text-white leading-none mb-6">
-          FORGING <br><span class="text-red-600">STABILITY.</span>
+        <h1 class="text-7xl md:text-9xl font-black leading-none mb-6">
+          FORGING <br><span class="text-red-600 border-b-8 border-red-600">STABILITY.</span>
         </h1>
-        <p class="text-lg md:text-2xl text-gray-300 font-light tracking-wide mb-10 max-w-3xl mx-auto">
-          Mayon Volcano Software Ltd. specializes in Web, Mobile, and 
-          <span class="text-white font-semibold">Legacy Systems Modernization.</span>
+        <p class="text-xl md:text-3xl font-light text-gray-300 mt-8">
+          Web, Mobile, and Legacy Systems Modernization.
         </p>
-        <a href="#services" class="inline-block bg-red-600 text-white px-12 py-5 font-bold rounded-sm hover:bg-red-700 transition-all uppercase tracking-widest text-sm shadow-2xl">
-          Our Expertise
-        </a>
       </div>
-    </div>
+    </section>
+
+    <section id="services" class="py-32 bg-white text-slate-900">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="mb-20">
+          <h2 class="text-5xl font-black uppercase tracking-tighter">Our Services</h2>
+          <div class="w-24 h-2 bg-red-600 mt-4"></div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-16">
+          <div class="space-y-4">
+            <h3 class="text-2xl font-bold text-red-600">01. Legacy Systems</h3>
+            <p class="text-slate-600 leading-relaxed text-lg">Modernizing battle-tested COBOL and RPG logic. We build high-speed FastAPI bridges to expose your mainframe data to the modern web.</p>
+          </div>
+          <div class="space-y-4">
+            <h3 class="text-2xl font-bold text-red-600">02. Web Engineering</h3>
+            <p class="text-slate-600 leading-relaxed text-lg">Scalable, high-concurrency platforms built with Ruby on Rails 8. Optimized for performance and global reach.</p>
+          </div>
+          <div class="space-y-4">
+            <h3 class="text-2xl font-bold text-red-600">03. Mobile Solutions</h3>
+            <p class="text-slate-600 leading-relaxed text-lg">Cross-platform mobile applications that bring your enterprise data to the palms of your users' hands.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-slate-950 border-t border-slate-800">
+      <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-4xl font-black mb-6 uppercase">Contact Us</h2>
+          <p class="text-gray-400 text-lg mb-8">Ready to modernize your infrastructure? Reach out to our team in the Bicol region.</p>
+          
+          <div class="space-y-6">
+            <div class="flex items-start space-x-4">
+              <span class="text-red-600 font-bold">ADDRESS:</span>
+              <span class="text-gray-200">Albay, Philippines</span>
+            </div>
+            <div class="flex items-start space-x-4">
+              <span class="text-red-600 font-bold">EMAIL:</span>
+              <a href="mailto:mayonvolcanosoftware@gmail.com" class="text-gray-200 hover:text-red-500 underline decoration-red-600 underline-offset-4 transition">
+                mayonvolcanosoftware@gmail.com
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-slate-900 p-8 border border-slate-800 rounded-sm">
+          <p class="text-sm uppercase tracking-widest text-red-600 font-bold mb-4">Availability</p>
+          <p class="text-2xl font-light text-white italic">"Serving global clients from the foot of the world's most perfect cone."</p>
+        </div>
+      </div>
+
+      <div class="mt-24 pt-8 border-t border-slate-900 text-center text-gray-600 text-xs uppercase tracking-widest">
+        &copy; <%= Time.current.year %> Mayon Volcano Software Ltd. | All Rights Reserved.
+      </div>
+    </section>
 
   </div>
 </div>
