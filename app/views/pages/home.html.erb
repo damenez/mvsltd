@@ -145,59 +145,72 @@
   </div>
 </section>
 
-<section id="case-study" class="py-32 bg-slate-900 text-white overflow-hidden">
+<section id="framework" class="py-32 bg-slate-900 text-white overflow-hidden">
   <div class="max-w-7xl mx-auto px-6">
     <div class="flex flex-col md:flex-row gap-16 items-center">
       
       <div class="w-full md:w-1/2 relative">
         <div class="absolute -top-10 -left-10 w-40 h-40 bg-red-600/20 rounded-full blur-3xl"></div>
         <div class="bg-slate-800 border border-slate-700 p-1 rounded-sm shadow-2xl">
-          <div class="bg-slate-900 p-6 border border-slate-800">
-            <h4 class="text-xs font-mono text-red-500 mb-4 uppercase tracking-widest">System Architecture: Logistics_V4</h4>
-            <div class="space-y-3 font-mono text-[10px] md:text-xs">
-              <p class="text-blue-400 font-bold">[MAINFRAME_CORE] <span class="text-gray-500">>> COBOL v4.2 Logic</span></p>
-              <div class="h-4 w-1 bg-gray-700 ml-4"></div>
-              <p class="text-green-400 font-bold">[MODERNIZATION_BRIDGE] <span class="text-gray-500">>> FastAPI + Zowe</span></p>
-              <div class="h-4 w-1 bg-gray-700 ml-4"></div>
-              <p class="text-yellow-400 font-bold">[FRONTEND_DELIVERY] <span class="text-gray-500">>> Rails 8 + React Mobile</span></p>
+          <div class="bg-slate-900 p-8 border border-slate-800">
+            <h4 class="text-xs font-mono text-red-500 mb-6 uppercase tracking-widest font-bold">The Mayon Bridge Architecture</h4>
+            <div class="space-y-4 font-mono text-[10px] md:text-sm">
+              <div class="flex items-center space-x-3">
+                <span class="text-blue-400 font-bold">[DATA_CORE]</span>
+                <span class="text-gray-500">→ IBM i / Mainframe (DB2)</span>
+              </div>
+              <div class="h-6 w-px bg-gray-700 ml-4"></div>
+              <div class="flex items-center space-x-3">
+                <span class="text-green-400 font-bold">[API_GATEWAY]</span>
+                <span class="text-gray-500">→ Python / FastAPI + Zowe</span>
+              </div>
+              <div class="h-6 w-px bg-gray-700 ml-4"></div>
+              <div class="flex items-center space-x-3">
+                <span class="text-yellow-400 font-bold">[UI_LAYER]</span>
+                <span class="text-gray-500">→ Rails 8 / React Native</span>
+              </div>
             </div>
-            <div class="mt-8 flex justify-between items-end">
-              <div class="text-3xl font-black text-white italic">99.9%</div>
-              <div class="text-[10px] uppercase text-gray-500 text-right">Uptime Maintained <br> During Migration</div>
+            <div class="mt-10 pt-6 border-t border-slate-800 flex justify-between items-center">
+              <span class="text-[10px] uppercase text-gray-500 tracking-widest">Stability Status:</span>
+              <span class="text-green-500 font-bold text-sm animate-pulse">● PRODUCTION_READY</span>
             </div>
           </div>
         </div>
       </div>
 
-      <div class="w-full md:w-1/2 space-y-6">
-        # <h3 class="text-sm font-bold text-red-600 uppercase tracking-[0.3em]">Featured Case Study</h3>
-        <h3 class="text-sm font-bold text-red-600 uppercase tracking-[0.3em]">Reference Architecture</h3>
-        <h2 class="text-4xl md:text-5xl font-black leading-tight">Modernizing Global Logistics for the 21st Century.</h2>
+      <div class="w-full md:w-1/2 space-y-8">
+        <h3 class="text-sm font-bold text-red-600 uppercase tracking-[0.3em]">Proprietary Methodology</h3>
+        <h2 class="text-4xl md:text-5xl font-black leading-tight">Bridging the Gap Between <br>Mainframe & Web.</h2>
         
-        <div class="space-y-4 text-gray-400 text-lg leading-relaxed">
+        <div class="space-y-6 text-gray-400 text-lg leading-relaxed">
           <p>
-            A leading logistics provider was struggling with a legacy COBOL-based inventory system that required manual terminal entry, causing significant delays in real-time tracking.
+            We developed the <strong>Mayon Bridge Framework</strong> to address the "Modernization Gap." Instead of risky, total system replacements, we wrap your existing COBOL and RPG business rules in secure, high-performance API layers.
           </p>
           <p>
-            <strong>The Solution:</strong> We architected a high-speed "Bridge" layer using <strong>Python and FastAPI</strong>, wrapping the battle-tested COBOL business rules into a secure REST API. This allowed for the immediate deployment of a modern Rails-based dashboard and mobile tracking apps.
+            By leveraging <strong>Zowe</strong> and <strong>Modern Python</strong>, we transform legacy data silos into live RESTful resources, enabling rapid deployment of web and mobile frontends without touching the integrity of your core logic.
           </p>
         </div>
 
-        <div class="grid grid-cols-2 gap-6 pt-6">
-          <div>
-            <p class="text-2xl font-bold text-white">40%</p>
-            <p class="text-xs uppercase tracking-widest text-gray-500">Reduction in Latency</p>
-          </div>
-          <div>
-            <p class="text-2xl font-bold text-white">Zero</p>
-            <p class="text-xs uppercase tracking-widest text-gray-500">Code Logic Errors</p>
-          </div>
-        </div>
+        <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-4">
+          <li class="flex items-center text-sm text-gray-300">
+            <span class="text-red-600 mr-2">/</span> Zero Logic Duplication
+          </li>
+          <li class="flex items-center text-sm text-gray-300">
+            <span class="text-red-600 mr-2">/</span> Sub-Second API Latency
+          </li>
+          <li class="flex items-center text-sm text-gray-300">
+            <span class="text-red-600 mr-2">/</span> Scalable Rails 8 Frontend
+          </li>
+          <li class="flex items-center text-sm text-gray-300">
+            <span class="text-red-600 mr-2">/</span> Secure IBM i Integration
+          </li>
+        </ul>
       </div>
 
     </div>
   </div>
 </section>
+
 
     <section id="contact" class="py-24 bg-slate-950 border-t border-slate-800">
       <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
