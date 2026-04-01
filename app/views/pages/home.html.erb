@@ -13,9 +13,11 @@
       <div class="hidden md:flex items-center space-x-10 text-xs font-bold uppercase tracking-[0.3em] text-gray-400">
         <a href="#services" class="hover:text-white transition">Services</a>
         <a href="#contact" class="hover:text-white transition">Location</a>
-        <a href="mailto:dennis@mayonvolcano.software?subject=Inquiry: IBM i Modernization & Rails 8" 
-           class="bg-red-600 hover:bg-red-700 text-white font-bold py-4 px-8 rounded-sm transition-all duration-300 inline-block">
-           Start Your Modernization</a>
+        <%= mail_to "dennis@mayonvolcano.software", 
+            "Start Your Modernization", 
+            subject: "Inquiry: IBM i Modernization & Rails 8",
+            class: "bg-red-600 hover:bg-red-700 text-white font-bold py-4 px-8 rounded-sm transition-all duration-300 inline-block",
+            data: { turbo: false } %>
       </div>
     </nav>
 
