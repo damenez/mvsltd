@@ -22,6 +22,27 @@
   </head>
 
   <body>
+  <div class="fixed top-0 left-0 w-full z-[100] bg-red-600 text-white py-2 px-6 text-[10px] font-bold uppercase tracking-widest shadow-lg">
+  <div class="max-w-7xl mx-auto flex justify-between items-center">
+    <div class="flex items-center space-x-4">
+      <span class="flex items-center">
+        <svg class="w-3 h-3 mr-1" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
+        Legazpi City, PH (GMT+8)
+      </span>
+      <span class="hidden md:inline-block border-l border-red-500 pl-4 uppercase">
+        Local Time: <%= Time.now.in_time_zone('Asia/Manila').strftime("%H:%M") %>
+      </span>
+    </div>
+    <div class="flex items-center space-x-2">
+      <div class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></div>
+      <span class="tracking-[0.2em]">Synchronized with AU/NZ Business Hours</span>
+    </div>
+  </div>
+</div>
+
+<div class="h-8"></div>
+
+
     <main class="container mx-auto mt-28 px-5 flex">
       <%= yield %>
     </main>
