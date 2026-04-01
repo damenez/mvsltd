@@ -153,56 +153,61 @@
         <div class="absolute -top-10 -left-10 w-40 h-40 bg-red-600/20 rounded-full blur-3xl"></div>
         <div class="bg-slate-800 border border-slate-700 p-1 rounded-sm shadow-2xl">
           <div class="bg-slate-900 p-8 border border-slate-800">
-            <h4 class="text-xs font-mono text-red-500 mb-6 uppercase tracking-widest font-bold">The Mayon Bridge Architecture</h4>
-            <div class="space-y-4 font-mono text-[10px] md:text-sm">
+            <h4 class="text-xs font-mono text-red-500 mb-6 uppercase tracking-widest font-bold text-center md:text-left">System i Modernization Stack</h4>
+            
+            <div class="space-y-4 font-mono text-[11px] md:text-sm">
               <div class="flex items-center space-x-3">
-                <span class="text-blue-400 font-bold">[DATA_CORE]</span>
-                <span class="text-gray-500">→ IBM i / Mainframe (DB2)</span>
+                <span class="text-blue-400 font-bold">[IBM_i_CORE]</span>
+                <span class="text-gray-500">→ DB2 / RPG / CL Programs</span>
               </div>
               <div class="h-6 w-px bg-gray-700 ml-4"></div>
               <div class="flex items-center space-x-3">
-                <span class="text-green-400 font-bold">[API_GATEWAY]</span>
-                <span class="text-gray-500">→ Python / FastAPI + Zowe</span>
+                <span class="text-green-400 font-bold">[REST_BRIDGE]</span>
+                <span class="text-gray-500">→ Python / FastAPI / ODBC</span>
               </div>
               <div class="h-6 w-px bg-gray-700 ml-4"></div>
               <div class="flex items-center space-x-3">
-                <span class="text-yellow-400 font-bold">[UI_LAYER]</span>
-                <span class="text-gray-500">→ Rails 8 / React Native</span>
+                <span class="text-yellow-400 font-bold">[CLIENT_APP]</span>
+                <span class="text-gray-500">→ Rails 8 / Mobile / Web</span>
               </div>
             </div>
+
             <div class="mt-10 pt-6 border-t border-slate-800 flex justify-between items-center">
-              <span class="text-[10px] uppercase text-gray-500 tracking-widest">Stability Status:</span>
-              <span class="text-green-500 font-bold text-sm animate-pulse">● PRODUCTION_READY</span>
+              <div class="flex flex-col">
+                <span class="text-[9px] uppercase text-gray-500 tracking-widest">Platform:</span>
+                <span class="text-white text-xs font-bold">AS/400 • iSeries • IBM i</span>
+              </div>
+              <span class="text-green-500 font-bold text-xs animate-pulse">● READY FOR DEPLOY</span>
             </div>
           </div>
         </div>
       </div>
 
       <div class="w-full md:w-1/2 space-y-8">
-        <h3 class="text-sm font-bold text-red-600 uppercase tracking-[0.3em]">Proprietary Methodology</h3>
-        <h2 class="text-4xl md:text-5xl font-black leading-tight">Bridging the Gap Between <br>Mainframe & Web.</h2>
+        <h3 class="text-sm font-bold text-red-600 uppercase tracking-[0.3em]">Proprietary Midrange Strategy</h3>
+        <h2 class="text-4xl md:text-5xl font-black leading-tight">Unlocking the Power of <br>Your IBM i Assets.</h2>
         
         <div class="space-y-6 text-gray-400 text-lg leading-relaxed">
           <p>
-            We developed the <strong>Mayon Bridge Framework</strong> to address the "Modernization Gap." Instead of risky, total system replacements, we wrap your existing COBOL and RPG business rules in secure, high-performance API layers.
+            Your <strong>AS/400</strong> systems are the backbone of your business, but their data shouldn't be trapped in green screens. We specialize in <strong>Midrange Modernization</strong>—transforming legacy RPG and DB2 logic into modern, connected resources.
           </p>
           <p>
-            By leveraging <strong>Zowe</strong> and <strong>Modern Python</strong>, we transform legacy data silos into live RESTful resources, enabling rapid deployment of web and mobile frontends without touching the integrity of your core logic.
+            The <strong>Mayon Bridge</strong> utilizes secure ODBC and Python layers to expose your <strong>IBM i</strong> business rules to the modern world via Rails 8, without compromising the legendary reliability of the Power Systems platform.
           </p>
         </div>
 
-        <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-4">
+        <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-4 border-t border-slate-800">
           <li class="flex items-center text-sm text-gray-300">
-            <span class="text-red-600 mr-2">/</span> Zero Logic Duplication
+            <span class="text-red-600 mr-2">/</span> RPG IV & CL Integration
           </li>
           <li class="flex items-center text-sm text-gray-300">
-            <span class="text-red-600 mr-2">/</span> Sub-Second API Latency
+            <span class="text-red-600 mr-2">/</span> DB2 for i Data Access
           </li>
           <li class="flex items-center text-sm text-gray-300">
-            <span class="text-red-600 mr-2">/</span> Scalable Rails 8 Frontend
+            <span class="text-red-600 mr-2">/</span> Modern Python/FastAPI API
           </li>
           <li class="flex items-center text-sm text-gray-300">
-            <span class="text-red-600 mr-2">/</span> Secure IBM i Integration
+            <span class="text-red-600 mr-2">/</span> Rails 8 Mobile Delivery
           </li>
         </ul>
       </div>
